@@ -3,14 +3,16 @@
 #include <fstream>
 #include "chiffrement.h"
 #include "dechiffrement.h"
+#include <windows.h>
 
 using namespace std;
 
 int main() {
 
-    string  fichierSource = "../fichiers_text/clair.txt";
-    string  fichier_destination = "../fichiers_text/chiffre.txt";
-    string  fichier_Dechiffrer = "../fichiers_text/dechiffre.txt";
+    string  fichierSource = "../fichiers_txt/clair.txt";
+    string  fichier_destination = "../fichiers_txt/chiffre.txt";
+    string  fichier_Dechiffrer = "../fichiers_txt/dechiffre.txt";
+    SetConsoleOutputCP(CP_UTF8); // Permet d'afficher des lettres accentuées
     int cle = 3;
 
     try {
